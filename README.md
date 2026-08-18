@@ -9,3 +9,4 @@ wichtig: Bier kalt stellen
 bitte kein alkoholfreies Radler klein warm
 
 Einstand planen :-)
+Häppchen?
